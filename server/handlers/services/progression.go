@@ -38,7 +38,7 @@ func HandleGetIoiAccountLinkStatus(w http.ResponseWriter, r *http.Request) {
 
 	resp := structs.GetIoiAccountLinkStatusResponse{
 		IsConfirmed:       true,
-		LinkedEmail:       "sou@nobb.ao",
+		LinkedEmail:       "Skyfall",
 		IoiAccountId:      uuid,
 		IoiAccountBaseUrl: "https://account.ioi.dk",
 	}

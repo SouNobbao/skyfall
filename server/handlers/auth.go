@@ -86,7 +86,7 @@ func HandleInit(w http.ResponseWriter, r *http.Request) {
 		Servertimeutc: time.Now().UTC().Format(time.RFC3339Nano),
 		Profileinit: structs.InitResponseProfileinitStruct{
 			Ias:     2,
-			Email:   "sou@nobb.ao",
+			Email:   "Skyfall",
 			Baseurl: "https://account.ioi.dk",
 		},
 	}
